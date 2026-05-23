@@ -1,0 +1,5 @@
+source="WinEventLog:Security" 
+EventCode=4625 
+| bucket span=5m _time 
+| stats count by Account_Name,_time 
+| where count > 5

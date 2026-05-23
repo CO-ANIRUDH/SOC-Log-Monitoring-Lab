@@ -1,0 +1,8 @@
+
+[tcpout]
+defaultGroup = default-autolb-group
+
+[tcpout:default-autolb-group]
+server = localhost:9997
+
+[tcpout-server://localhost:9997]
